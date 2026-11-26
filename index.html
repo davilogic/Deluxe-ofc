@@ -3,170 +3,173 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#09090d">
-<title>DELUXE OFC | Guilda Free Fire</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#090909">
+<title>DELUXE OFC | Recrutamento ADM</title>
 <style>
-:root{--red:#ff1744;--red2:#a90025;--bg:#08080c;--panel:#121218;--muted:#b8b8c5;--line:rgba(255,23,68,.3);--glow:0 0 22px rgba(255,23,68,.32)}
-*{box-sizing:border-box;margin:0;padding:0;scroll-behavior:smooth}
-body{background:radial-gradient(ellipse at 80% 10%,rgba(150,0,35,.2),transparent 35%),radial-gradient(ellipse at 10% 55%,rgba(255,23,68,.09),transparent 32%),var(--bg);color:#f7f7fb;font-family:'Rajdhani',sans-serif;overflow-x:hidden}
-body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.16;z-index:-1;background-image:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);background-size:34px 34px}
-h1,h2,h3,.brand,.tag{font-family:Orbitron,sans-serif;text-transform:uppercase;letter-spacing:1.5px}
-a{color:inherit}
-header{position:sticky;top:0;z-index:50;background:rgba(8,8,12,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);padding:12px 5%;display:flex;align-items:center;justify-content:space-between;gap:14px}
-.brand{font-weight:900;font-size:1.15rem;text-decoration:none;white-space:nowrap}.brand b{color:var(--red)}
-.brand-mark{display:inline-grid;place-items:center;width:38px;height:38px;border:1px solid var(--red);border-radius:12px;margin-right:8px;color:var(--red);box-shadow:var(--glow);transform:rotate(-5deg)}
-nav{display:flex;gap:18px;align-items:center}nav a{text-decoration:none;font-weight:700;font-size:1rem;color:#ddd;transition:.2s}nav a:hover{color:var(--red)}
-.menu-btn{display:none;background:transparent;border:1px solid var(--line);color:white;border-radius:8px;padding:8px 11px;font-size:1.2rem}
-.hero{min-height:80vh;padding:90px 8% 70px;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:35px}
-.eyebrow{display:inline-block;color:#ff8da2;border:1px solid var(--line);background:rgba(255,23,68,.1);padding:8px 13px;border-radius:5px;font-weight:700;letter-spacing:2px;margin-bottom:20px}
-.hero h1{font-size:clamp(2.4rem,6vw,5rem);line-height:1.08;margin-bottom:18px}.hero h1 span,.section-title span{color:var(--red);text-shadow:var(--glow)}
-.hero p{font-size:1.25rem;color:var(--muted);line-height:1.55;max-width:650px;margin-bottom:28px}
-.slogan{font-size:1.3rem;font-weight:700;border-left:4px solid var(--red);padding-left:13px;margin-bottom:18px;letter-spacing:3px}
-.actions{display:flex;flex-wrap:wrap;gap:12px}
-.btn{display:inline-flex;justify-content:center;align-items:center;gap:9px;text-decoration:none;border:1px solid var(--red);background:linear-gradient(120deg,var(--red2),var(--red));color:white;padding:13px 20px;border-radius:7px;font-family:Orbitron,sans-serif;font-weight:700;font-size:.83rem;cursor:pointer;box-shadow:var(--glow);transition:.25s}
-.btn:hover{transform:translateY(-3px);filter:brightness(1.15)}.btn.outline{background:transparent;box-shadow:none}
-.emblem{width:min(330px,75vw);aspect-ratio:1;border:2px solid var(--red);border-radius:50%;display:grid;place-items:center;margin:auto;background:radial-gradient(circle,rgba(255,23,68,.22),rgba(20,10,15,.8) 62%);box-shadow:0 0 0 12px rgba(255,23,68,.04),0 0 65px rgba(255,23,68,.24);animation:float 4s ease-in-out infinite}
-.emblem span{font-size:clamp(6rem,17vw,10rem);filter:drop-shadow(0 0 18px var(--red))}
-section{padding:75px 8%;scroll-margin-top:75px}
-.section-head{text-align:center;margin-bottom:38px}.section-title{font-size:clamp(1.6rem,4vw,2.5rem);margin-bottom:12px}.line{height:3px;width:90px;margin:auto;background:var(--red);box-shadow:var(--glow);border-radius:10px}
-.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-.card{background:linear-gradient(145deg,rgba(26,20,26,.96),rgba(13,13,19,.96));border:1px solid var(--line);border-radius:13px;padding:25px;position:relative;overflow:hidden;transition:.3s}
-.card:before{content:"";position:absolute;inset:0 auto 0 0;width:3px;background:var(--red);box-shadow:var(--glow)}
-.card:hover{transform:translateY(-5px);border-color:var(--red);box-shadow:var(--glow)}
-.card h3{font-size:1.12rem;color:#ff607d;margin:8px 0 12px}.card p,.card li{color:#d1d1da;font-size:1.08rem;line-height:1.5}
-.card ul{padding-left:20px;margin-top:14px}.card li{margin:5px 0}
-.tag{display:inline-block;font-size:.7rem;color:white;background:var(--red2);padding:6px 10px;border-radius:30px;font-weight:700}
-.guild-main{border:1px solid var(--red);box-shadow:var(--glow)}
-.guild-id{font-family:Orbitron,sans-serif;color:#ff8da2;font-size:.78rem;margin:8px 0 13px;overflow-wrap:anywhere}
-.story{max-width:900px;margin:auto;text-align:center}.story p{font-size:1.2rem;line-height:1.7;color:#d2d2dc}
-.quote{margin:25px auto 0;padding:18px;border-left:3px solid var(--red);background:rgba(255,23,68,.08);max-width:750px;font-style:italic;color:#fff;font-size:1.12rem}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:28px}.stat{padding:18px;text-align:center;background:rgba(255,23,68,.07);border:1px solid var(--line);border-radius:10px}.stat strong{display:block;font:900 1.5rem Orbitron;color:var(--red)}.stat span{color:var(--muted);font-weight:700}
-.recruit-wrap{max-width:680px;margin:auto}.form-card{background:var(--panel);border:1px solid var(--red);border-radius:14px;padding:clamp(20px,5vw,35px);box-shadow:var(--glow)}
-.form-card>p{color:var(--muted);margin:0 0 22px;font-size:1.1rem}
-label{display:block;font-family:Orbitron,sans-serif;font-size:.78rem;font-weight:700;margin:16px 0 7px}
-input,select{width:100%;padding:14px;background:#08080c;border:1px solid #57303a;border-radius:7px;color:white;font:600 1.05rem Rajdhani,sans-serif;outline:none}
-input:focus,select:focus{border-color:var(--red);box-shadow:0 0 0 3px rgba(255,23,68,.12)}
-.form-card button{width:100%;margin-top:22px}
-.notice{margin-top:15px;color:#bcbcc8;font-size:.95rem;text-align:center}
-.mod-box{max-width:680px;margin:24px auto 0;padding:18px;border:1px dashed var(--line);border-radius:10px;text-align:center;color:var(--muted)}
-footer{text-align:center;padding:35px 7%;border-top:1px solid var(--line);background:#050508;color:var(--muted)}
-footer strong{font-family:Orbitron,sans-serif;color:white}footer b{color:var(--red)}
-.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}.reveal.show{opacity:1;transform:none}
-@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-13px)}}
-@media(max-width:800px){header{padding:10px 4%}nav{display:none;position:absolute;top:100%;left:0;right:0;background:#0b0b10;border-bottom:1px solid var(--line);padding:16px;flex-direction:column;align-items:stretch;gap:0}nav.open{display:flex}nav a{padding:13px;border-bottom:1px solid rgba(255,255,255,.06)}.menu-btn{display:block}.hero{grid-template-columns:1fr;text-align:center;padding:65px 6% 45px;gap:40px}.hero p{margin-left:auto;margin-right:auto}.slogan{display:inline-block;text-align:left}.actions{justify-content:center}.emblem{width:min(245px,65vw)}section{padding:58px 5%}.grid{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.card{padding:22px}}
-@media(max-width:380px){.brand{font-size:.95rem}.brand-mark{width:32px;height:32px}.hero h1{font-size:2.25rem}.btn{width:100%;font-size:.75rem}.stats{grid-template-columns:1fr}}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+:root{--red:#ed1c24;--bg:#080808;--panel:#121212;--line:#292929;--text:#f5f5f5;--muted:#a7a7a7}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at top,#291010 0,#080808 42%);color:var(--text);font-family:Arial,Helvetica,sans-serif;min-height:100vh}
+header{padding:28px 16px 20px;text-align:center;border-bottom:1px solid #2a1717;background:linear-gradient(180deg,#170909aa,transparent)}
+.logo{display:inline-flex;align-items:center;justify-content:center;width:70px;height:70px;border:2px solid var(--red);border-radius:18px;color:#fff;font-weight:900;font-size:24px;transform:rotate(-3deg);box-shadow:0 0 28px #ed1c2430}
+h1{margin:18px 0 6px;font-size:clamp(25px,6vw,38px);letter-spacing:2px;font-weight:900}
+h1 span{color:var(--red)}
+header p{margin:0;color:var(--muted);font-size:14px}
+main{width:min(780px,calc(100% - 24px));margin:24px auto 40px}
+.intro,.section,.endnote{background:linear-gradient(145deg,#151515,#0e0e0e);border:1px solid var(--line);border-radius:16px;padding:20px;margin-bottom:16px;box-shadow:0 12px 35px #0005}
+.intro{border-top:3px solid var(--red)}
+.intro h2{margin:0 0 10px;font-size:20px}
+.intro p{color:#c4c4c4;line-height:1.6;margin:8px 0}
+.notice{font-size:13px;color:#ffb5b5!important;background:#2a1111;padding:10px 12px;border-radius:9px}
+.progress-wrap{margin:18px 0 0}
+.progress-meta{display:flex;justify-content:space-between;color:var(--muted);font-size:12px;margin-bottom:7px}
+.progress{height:6px;background:#292929;border-radius:10px;overflow:hidden}
+.progress div{height:100%;width:0;background:var(--red);transition:width .2s}
+.section h2{font-size:17px;margin:0 0 5px;color:#fff}
+.section .sub{font-size:12px;color:var(--muted);margin:0 0 20px}
+.field{margin:0 0 20px}
+.field:last-child{margin-bottom:0}
+label,.question{display:block;font-size:14px;font-weight:700;line-height:1.45;margin-bottom:9px}
+.num{color:var(--red);margin-right:6px}
+input[type=text],input[type=number],textarea,select{width:100%;background:#090909;color:#fff;border:1px solid #343434;border-radius:10px;padding:13px 12px;font:inherit;outline:none}
+input:focus,textarea:focus,select:focus{border-color:var(--red);box-shadow:0 0 0 2px #ed1c241c}
+textarea{resize:vertical;min-height:95px}
+select{appearance:auto}
+.options{display:grid;gap:9px}
+.option{display:flex;align-items:center;gap:10px;background:#0b0b0b;border:1px solid #292929;border-radius:9px;padding:11px;font-size:14px;font-weight:400;cursor:pointer}
+.option input{accent-color:var(--red);width:17px;height:17px;flex-shrink:0}
+.required{color:var(--red)}
+.actions{display:grid;gap:10px}
+button{width:100%;border:0;border-radius:12px;padding:15px 16px;font-size:15px;font-weight:800;cursor:pointer}
+.send{background:var(--red);color:white;box-shadow:0 8px 24px #ed1c2430}
+.clear{background:#1a1a1a;color:#ddd;border:1px solid #333}
+button:active{transform:scale(.99)}
+.endnote{text-align:center;color:var(--muted);font-size:12px;line-height:1.5}
+footer{text-align:center;color:#666;font-size:11px;padding:0 12px 25px}
+@media(min-width:620px){.section{padding:25px}.intro{padding:25px}.options.cols{grid-template-columns:1fr 1fr}}
 </style>
 </head>
 <body>
 <header>
-  <a class="brand" href="#inicio"><span class="brand-mark">🐺</span>DELUXE <b>OFC</b></a>
-  <button class="menu-btn" id="menu-btn" aria-label="Abrir menu" aria-expanded="false">☰</button>
-  <nav id="nav">
-    <a href="#inicio">⌂ Início</a><a href="#historia">♛ História</a><a href="#guildas">⚔ Guildas</a><a href="#recrutamento">✚ Recrutamento</a>
-  </nav>
+  <div class="logo">DX</div>
+  <h1>DELUXE <span>OFC</span></h1>
+  <p>RECRUTAMENTO OFICIAL • ADM AJUDANTE</p>
 </header>
-
 <main>
-<section class="hero" id="inicio">
-  <div class="reveal">
-    <div class="eyebrow">⚡ GUILDA COMPETITIVA • FREE FIRE</div>
-    <h1>SOMOS A <span>DELUXE OFC</span></h1>
-    <div class="slogan">🐺 NASCIDOS PRA VENCER</div>
-    <p>Uma família formada por união, foco e respeito. São 3 guildas trabalhando para fortalecer a alcateia e crescer no cenário competitivo do Free Fire.</p>
-    <div class="actions"><a class="btn" href="#recrutamento">✚ QUERO ENTRAR</a><a class="btn outline" href="#guildas">⚔ CONHECER AS GUILDAS</a></div>
+  <div class="intro">
+    <h2>Formulário de recrutamento</h2>
+    <p>Estamos procurando pessoas comprometidas, responsáveis, ativas e que queiram ajudar nossa guilda a crescer.</p>
+    <p>Responda com sinceridade. A liderança analisará suas respostas antes de tomar uma decisão.</p>
+    <p class="notice">⚠️ Preencher o formulário não garante aprovação. O cargo exige respeito, maturidade e dedicação.</p>
+    <div class="progress-wrap">
+      <div class="progress-meta"><span>Progresso do formulário</span><span id="count">0 respondidas</span></div>
+      <div class="progress"><div id="bar"></div></div>
+    </div>
   </div>
-  <div class="emblem reveal" aria-label="Emblema de lobo"><span>🐺</span></div>
-</section>
 
-<section id="historia">
-  <div class="section-head reveal"><h2 class="section-title">A ORIGEM DA <span>ALCATEIA</span></h2><div class="line"></div></div>
-  <div class="story reveal">
-    <p>A <strong>DELUXE OFC</strong> nasceu com a missão de reunir jogadores ativos, dedicados e comprometidos. Sob a liderança de <strong>DOKA</strong>, nossa família busca evolução constante, organização e bons resultados nas Guerras de Guildas.</p>
-    <div class="quote">“Ninguém bebe um gole do seu sofrimento, mas quando é para brindar sua vitória todos querem estar de copo cheio.” — DOKA</div>
-    <div class="stats"><div class="stat"><strong>03</strong><span>GUILDAS</span></div><div class="stat"><strong>07</strong><span>NÍVEL DA PRINCIPAL</span></div><div class="stat"><strong>🐺</strong><span>UMA ALCATEIA</span></div></div>
-  </div>
-</section>
+  <form id="recruitForm">
+    <section class="section">
+      <h2>01 — Informações pessoais</h2><p class="sub">Seus dados dentro do Free Fire e da comunidade.</p>
+      <div class="field"><label><span class="num">01.</span>Nick atual no Free Fire <span class="required">*</span></label><input name="Nick no Free Fire" type="text" required maxlength="80" placeholder="Seu nick"></div>
+      <div class="field"><label><span class="num">02.</span>ID do Free Fire <span class="required">*</span></label><input name="ID do Free Fire" type="text" required inputmode="numeric" maxlength="30" placeholder="Seu ID"></div>
+      <div class="field"><label><span class="num">03.</span>Qual é a sua idade? <span class="required">*</span></label><input name="Idade" type="number" required min="10" max="99" placeholder="Sua idade"></div>
+      <div class="field"><label><span class="num">04.</span>Como gosta de ser chamado?</label><input name="Apelido" type="text" maxlength="60" placeholder="Apelido (opcional)"></div>
+      <div class="field"><label><span class="num">05.</span>Nick no Discord</label><input name="Nick no Discord" type="text" maxlength="80" placeholder="Seu nick no Discord"></div>
+      <div class="field"><label><span class="num">06.</span>ID do Discord</label><input name="ID do Discord" type="text" maxlength="40" placeholder="Seu ID do Discord"></div>
+      <div class="field"><label><span class="num">07.</span>Há quanto tempo está na DELUXE OFC? <span class="required">*</span></label><input name="Tempo na Deluxe" type="text" required maxlength="80" placeholder="Ex.: 2 meses"></div>
+      <div class="field"><label><span class="num">08.</span>Você possui outras contas no Free Fire?</label><div class="options"><label class="option"><input type="radio" name="Outras contas" value="Sim">Sim</label><label class="option"><input type="radio" name="Outras contas" value="Não">Não</label></div></div>
+    </section>
 
-<section id="guildas">
-  <div class="section-head reveal"><h2 class="section-title">IMPÉRIO <span>DELUXE</span></h2><div class="line"></div></div>
-  <div class="grid">
-    <article class="card guild-main reveal"><span class="tag">🏆 PRINCIPAL • TOP REGIONAL</span><h3>DELUXE OFC 1</h3><div class="guild-id">ID: 2053265505 • NÍVEL 7</div><p>A elite da alcateia. Foco em pontuação, atividade e Guerra de Guildas.</p><ul><li>Nível máximo (7)</li><li>Top Regional</li><li>Rumo ao Top Brasil</li><li>Compromisso semanal</li></ul></article>
-    <article class="card reveal"><span class="tag">⚔ COMPETITIVO & APOIO</span><h3>DELUXE OFC 2</h3><div class="guild-id">DIVISÃO ATIVA</div><p>Espaço para jogadores competitivos que querem evoluir e fortalecer a família.</p><ul><li>Treinos e x-treinos</li><li>Line-ups competitivas</li><li>Oportunidade de promoção</li><li>União e disciplina</li></ul></article>
-    <article class="card reveal"><span class="tag">🔥 BASE & RECRUTAMENTO</span><h3>DELUXE OFC 3</h3><div class="guild-id">PORTA DE ENTRADA</div><p>Uma base para novos membros mostrarem atividade, dedicação e vontade de crescer.</p><ul><li>Recrutamento</li><li>Foco em atividade</li><li>Evolução constante</li><li>Respeito à hierarquia</li></ul></article>
-  </div>
-</section>
+    <section class="section">
+      <h2>02 — Experiência e atividade</h2><p class="sub">Queremos entender sua experiência e disponibilidade.</p>
+      <div class="field"><label><span class="num">09.</span>Já foi ADM, ajudante ou líder de alguma guilda?</label><div class="options"><label class="option"><input type="radio" name="Experiência como ADM" value="Sim">Sim</label><label class="option"><input type="radio" name="Experiência como ADM" value="Não">Não</label></div></div>
+      <div class="field"><label><span class="num">10.</span>Se já foi ADM, em qual guilda e por quanto tempo?</label><textarea name="Detalhes da experiência" maxlength="1000"></textarea></div>
+      <div class="field"><label><span class="num">11.</span>Quantas horas por dia costuma ficar ativo?</label><select name="Horas ativo"><option value="">Selecione</option><option>Menos de 1 hora</option><option>1 a 2 horas</option><option>3 a 4 horas</option><option>Mais de 4 horas</option></select></div>
+      <div class="field"><label><span class="num">12.</span>Em quais horários costuma estar disponível?</label><input name="Horários disponíveis" type="text" maxlength="100" placeholder="Ex.: tarde e noite"></div>
+      <div class="field"><label><span class="num">13.</span>Consegue acompanhar as mensagens do grupo e Discord diariamente?</label><div class="options"><label class="option"><input type="radio" name="Acompanha mensagens" value="Sim">Sim</label><label class="option"><input type="radio" name="Acompanha mensagens" value="Não">Não</label><label class="option"><input type="radio" name="Acompanha mensagens" value="Às vezes">Às vezes</label></div></div>
+      <div class="field"><label><span class="num">14.</span>Tem disponibilidade para ajudar nos finais de semana?</label><div class="options"><label class="option"><input type="radio" name="Finais de semana" value="Sim">Sim</label><label class="option"><input type="radio" name="Finais de semana" value="Não">Não</label><label class="option"><input type="radio" name="Finais de semana" value="Depende do dia">Depende do dia</label></div></div>
+      <div class="field"><label><span class="num">15.</span>Costuma participar das guerras de guildas?</label><select name="Participação nas guerras"><option value="">Selecione</option><option>Sempre</option><option>Frequentemente</option><option>Às vezes</option><option>Raramente</option></select></div>
+    </section>
 
-<section id="recrutamento">
-  <div class="section-head reveal"><h2 class="section-title">ENTRE PARA A <span>DELUXE</span></h2><div class="line"></div></div>
-  <div class="recruit-wrap reveal">
-    <form class="form-card" id="recruit-form">
-      <p>🐺 Preencha sua ficha. Ao tocar em enviar, o WhatsApp será aberto com seus dados prontos para mandar à liderança.</p>
-      <label for="nick">SEU NICK NO FREE FIRE</label><input id="nick" name="nick" type="text" maxlength="30" placeholder="Ex: DLX SEUNICK" required>
-      <label for="player-id">SEU ID NO JOGO</label><input id="player-id" name="player-id" type="text" inputmode="numeric" pattern="[0-9]{5,15}" maxlength="15" placeholder="Digite seu ID do Free Fire" required>
-      <label for="guild-choice">GUILDA DE INTERESSE</label><select id="guild-choice" name="guild-choice" required><option value="DELUXE OFC 1">DELUXE OFC 1 — Principal</option><option value="DELUXE OFC 2">DELUXE OFC 2 — Competitivo</option><option value="DELUXE OFC 3">DELUXE OFC 3 — Recrutamento</option></select>
-      <label for="role">SUA FUNÇÃO</label><select id="role" name="role" required><option value="Full gás">Full gás</option><option value="Cura">Cura</option><option value="Outra função">Outra função</option></select>
-      <button class="btn" type="submit">📲 ENVIAR FICHA PELO WHATSAPP</button>
-      <div class="notice" id="form-feedback" role="status">O envio é concluído quando você tocar em “Enviar” dentro do WhatsApp.</div>
-    </form>
-    <div class="mod-box">🛡️ <strong>ÁREA DA LIDERANÇA:</strong> as fichas enviadas por este formulário chegam diretamente ao WhatsApp da guilda. Os moderadores autorizados podem acompanhar as candidaturas na conversa/caixa de entrada do WhatsApp.</div>
-  </div>
-</section>
+    <section class="section">
+      <h2>03 — Responsabilidade como ADM</h2><p class="sub">Responda com sinceridade e explique suas motivações.</p>
+      <div class="field"><label><span class="num">16.</span>Por que quer ser ADM Ajudante da DELUXE OFC? <span class="required">*</span></label><textarea name="Motivo para ser ADM" required maxlength="1500"></textarea></div>
+      <div class="field"><label><span class="num">17.</span>O que significa ser um ADM responsável para você? <span class="required">*</span></label><textarea name="ADM responsável" required maxlength="1500"></textarea></div>
+      <div class="field"><label><span class="num">18.</span>Quais seriam suas principais funções como ADM Ajudante? <span class="required">*</span></label><textarea name="Funções como ADM" required maxlength="1500"></textarea></div>
+      <div class="field"><label><span class="num">19.</span>Está disposto a ajudar sem receber benefícios ou privilégios especiais?</label><div class="options"><label class="option"><input type="radio" name="Ajudar sem privilégios" value="Sim">Sim</label><label class="option"><input type="radio" name="Ajudar sem privilégios" value="Não">Não</label></div></div>
+      <div class="field"><label><span class="num">20.</span>Entende que o cargo exige responsabilidade e não serve apenas para ter autoridade?</label><div class="options"><label class="option"><input type="radio" name="Entende responsabilidade" value="Sim">Sim</label><label class="option"><input type="radio" name="Entende responsabilidade" value="Não">Não</label></div></div>
+      <div class="field"><label><span class="num">21.</span>Aceita receber orientações e correções da liderança?</label><div class="options"><label class="option"><input type="radio" name="Aceita orientações" value="Sim">Sim</label><label class="option"><input type="radio" name="Aceita orientações" value="Não">Não</label></div></div>
+      <div class="field"><label><span class="num">22.</span>Se ficar sem tempo para exercer suas funções, avisaria a liderança?</label><div class="options"><label class="option"><input type="radio" name="Avisaria indisponibilidade" value="Sim">Sim</label><label class="option"><input type="radio" name="Avisaria indisponibilidade" value="Não">Não</label></div></div>
+    </section>
+
+    <section class="section">
+      <h2>04 — Situações e resolução de problemas</h2><p class="sub">Estas respostas são importantes para avaliar seu bom senso.</p>
+      <div class="field"><label><span class="num">23.</span>Dois membros começam a discutir no grupo da guilda. Como resolveria?</label><textarea name="Discussão entre membros" maxlength="1500"></textarea></div>
+      <div class="field"><label><span class="num">24.</span>Um membro que é seu amigo desrespeita as regras. O que faria?</label><textarea name="Amigo quebra regra" maxlength="1500"></textarea></div>
+      <div class="field"><label><span class="num">25.</span>Um membro reclama de uma punição aplicada por você. Como agiria?</label><textarea name="Reclamação de punição" maxlength="1500"></textarea></div>
+      <div class="field"><label><span class="num">26.</span>Você percebe que um ADM está abusando do cargo. Qual seria sua atitude?</label><textarea name="ADM abusando do cargo" maxlength="1500"></textarea></div>
+      <div class="field"><label><span class="num">27.</span>Um membro está inativo há vários dias e não faz pontos semanais. Como lidaria com isso?</label><textarea name="Membro inativo" maxlength="1500"></textarea></div>
+      <div class="field"><label><span class="num">28.</span>Um jogador provoca e desrespeita a DELUXE OFC em outra guilda. O que faria?</label><textarea name="Provocação de outra guilda" maxlength="1500"></textarea></div>
+      <div class="field"><label><span class="num">29.</span>Você aplicou uma punição e depois percebeu que estava errado. O que faria?</label><textarea name="Punição aplicada errada" maxlength="1500"></textarea></div>
+      <div class="field"><label><span class="num">30.</span>Se um membro importante da guilda quebrar uma regra, deve receber a mesma punição que os outros? Explique.</label><textarea name="Regra para membro importante" maxlength="1500"></textarea></div>
+    </section>
+
+    <section class="section">
+      <h2>05 — Conhecimento sobre a DELUXE OFC</h2><p class="sub">Mostre suas ideias para fortalecer a guilda.</p>
+      <div class="field"><label><span class="num">31.</span>Qual é o principal objetivo da DELUXE OFC?</label><textarea name="Objetivo da Deluxe" maxlength="1500"></textarea></div>
+      <div class="field"><label><span class="num">32.</span>O que diferencia a DELUXE OFC de outras guildas?</label><textarea name="Diferencial da Deluxe" maxlength="1500"></textarea></div>
+      <div class="field"><label><span class="num">33.</span>O que faria para aumentar a atividade dos membros?</label><textarea name="Aumentar atividade" maxlength="1500"></textarea></div>
+      <div class="field"><label><span class="num">34.</span>Como ajudaria a guilda a conseguir mais pontos na guerra de guildas?</label><textarea name="Mais pontos na guerra" maxlength="1500"></textarea></div>
+      <div class="field"><label><span class="num">35.</span>Está disposto a ajudar no recrutamento de novos jogadores?</label><div class="options"><label class="option"><input type="radio" name="Ajudar no recrutamento" value="Sim">Sim</label><label class="option"><input type="radio" name="Ajudar no recrutamento" value="Não">Não</label></div></div>
+      <div class="field"><label><span class="num">36.</span>Tem alguma ideia para melhorar a organização da guilda?</label><textarea name="Ideias para organização" maxlength="1500"></textarea></div>
+    </section>
+
+    <section class="section">
+      <h2>06 — Compromisso final</h2><p class="sub">Confirme seu compromisso com a equipe.</p>
+      <div class="field"><label><span class="num">37.</span>Aceita seguir todas as regras da DELUXE OFC?</label><div class="options"><label class="option"><input type="radio" name="Seguir regras" value="Sim">Sim</label><label class="option"><input type="radio" name="Seguir regras" value="Não">Não</label></div></div>
+      <div class="field"><label><span class="num">38.</span>Aceita que o cargo pode ser retirado caso não cumpra suas funções?</label><div class="options"><label class="option"><input type="radio" name="Cargo pode ser retirado" value="Sim">Sim</label><label class="option"><input type="radio" name="Cargo pode ser retirado" value="Não">Não</label></div></div>
+      <div class="field"><label><span class="num">39.</span>Promete não usar o cargo para ameaçar, humilhar ou favorecer membros?</label><div class="options"><label class="option"><input type="radio" name="Compromisso de respeito" value="Sim">Sim</label><label class="option"><input type="radio" name="Compromisso de respeito" value="Não">Não</label></div></div>
+      <div class="field"><label><span class="num">40.</span>Por que a liderança deveria escolher você e não outro candidato? <span class="required">*</span></label><textarea name="Por que escolher você" required maxlength="2000"></textarea></div>
+      <div class="field"><label><span class="num">41.</span>Deixe uma mensagem final para a liderança da DELUXE OFC.</label><textarea name="Mensagem final" maxlength="1500"></textarea></div>
+    </section>
+
+    <div class="endnote">Ao tocar em enviar, suas respostas serão organizadas em uma mensagem para o WhatsApp da liderança. Revise os dados antes de enviar.</div>
+    <div class="actions">
+      <button class="send" type="submit">ENVIAR RESPOSTAS PELO WHATSAPP</button>
+      <button class="clear" type="reset">Limpar formulário</button>
+    </div>
+  </form>
 </main>
-<footer><strong>DELUXE <b>OFC</b></strong><p>🐺 Líder fundador: <strong>DOKA</strong> • União • Foco • Respeito • Evolução</p><p>© 2026 DELUXE OFC • Free Fire</p></footer>
-
+<footer>DELUXE OFC • FORMULÁRIO OFICIAL DE RECRUTAMENTO</footer>
 <script>
-const WHATSAPP_NUMBER = "554991467726"; // Brasil +55, DDD 49
-const form = document.getElementById("recruit-form");
-const feedback = document.getElementById("form-feedback");
-form.addEventListener("submit", function(event) {
-  event.preventDefault();
-  if (!form.reportValidity()) return;
-  const nick = document.getElementById("nick").value.trim();
-  const playerId = document.getElementById("player-id").value.trim();
-  const guild = document.getElementById("guild-choice").value;
-  const role = document.getElementById("role").value;
-  const message = [
-    "🐺 *NOVA FICHA DE RECRUTAMENTO — DELUXE OFC*",
-    "",
-    "🎮 *Nick:* " + nick,
-    "🆔 *ID:* " + playerId,
-    "⚔️ *Guilda desejada:* " + guild,
-    "🎯 *Função:* " + role,
-    "",
-    "Olá! Quero participar da DELUXE OFC."
-  ].join("\n");
-  const url = "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(message);
-  feedback.textContent = "Abrindo o WhatsApp. Confira os dados e toque em Enviar para concluir sua candidatura.";
-  const opened = window.open(url, "_blank", "noopener,noreferrer");
-  if (!opened) window.location.href = url;
+const form=document.getElementById('recruitForm'), count=document.getElementById('count'), bar=document.getElementById('bar');
+function updateProgress(){
+  const fields=[...form.querySelectorAll('input:not([type=radio]),textarea,select')];
+  const names=[...new Set([...form.querySelectorAll('input[type=radio]')].map(x=>x.name))];
+  let total=fields.length+names.length, filled=fields.filter(x=>x.value.trim()).length;
+  names.forEach(n=>{if(form.querySelector('input[name="'+CSS.escape(n)+'"]:checked'))filled++});
+  count.textContent=filled+' de '+total+' respondidas';
+  bar.style.width=(total?filled/total*100:0)+'%';
+}
+form.addEventListener('input',updateProgress);
+form.addEventListener('change',updateProgress);
+form.addEventListener('reset',()=>setTimeout(updateProgress,0));
+form.addEventListener('submit',function(e){
+  e.preventDefault();
+  if(!form.reportValidity())return;
+  const data=new FormData(form), lines=['🔴 *DELUXE OFC — RECRUTAMENTO ADM AJUDANTE*','', '*NOVO CANDIDATO*',''];
+  const done=new Set();
+  for(const [key,value] of data.entries()){
+    if(done.has(key))continue;
+    done.add(key);
+    const vals=data.getAll(key).filter(Boolean);
+    lines.push('*'+key+':* '+(vals.join(', ')||'Não informado'),'');
+  }
+  lines.push('— Enviado pelo formulário DELUXE OFC');
+  const msg=encodeURIComponent(lines.join('\n'));
+  const phone='554991467726';
+  window.location.href='https://wa.me/'+phone+'?text='+msg;
 });
-
-const menuButton = document.getElementById("menu-btn");
-const nav = document.getElementById("nav");
-menuButton.addEventListener("click", () => {
-  const open = nav.classList.toggle("open");
-  menuButton.setAttribute("aria-expanded", String(open));
-  menuButton.textContent = open ? "✕" : "☰";
-});
-nav.querySelectorAll("a").forEach(link => link.addEventListener("click", () => {
-  nav.classList.remove("open");
-  menuButton.setAttribute("aria-expanded", "false");
-  menuButton.textContent = "☰";
-}));
-
-const observer = new IntersectionObserver(entries => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      entry.target.classList.add("show");
-      observer.unobserve(entry.target);
-    }
-  });
-}, {threshold: 0.12});
-document.querySelectorAll(".reveal").forEach(element => observer.observe(element));
+updateProgress();
 </script>
 </body>
 </html>
